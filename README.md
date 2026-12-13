@@ -12,7 +12,7 @@
 
 ### 🎓 About Me
 
-- 🖥️ Computer Science student — **BSCS-4A**, Reg. No. `242201035`
+- 🖥️ Computer Science student — **BSCS-5A**, Reg. No. `242201035`
 - 🏫 **Institute of Space Technology — KICSIT, Kahuta Campus**
 - 📚 Currently deep in: **COAL (Assembly)**, **Applied Physics**, **Advanced Database Management Systems**, **Computer Architecture**
 - 🌱 Always tinkering with something on the side
