@@ -1,43 +1,61 @@
-<h1 align="center">Hey there, I'm Mohammad Huzaifa Iqbal 👋</h1>
+# 👋 Hey there, I'm Mohammad Huzaifa Iqbal!
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=BSCS-4A+Student+%40+IST+Kahuta;Assembly+%26+x86+Architecture+Enjoyer;Powered+by+Coffee+%E2%98%95+and+Deadlines;Let's+Build+Something+Cool&font=Fira%20Code&center=true&width=650&height=50&duration=3000&pause=800&color=2ECC71&vCenter=true&size=24" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=BSCS-5A+Student+%40+IST+Kahuta;Computer+Science+Enthusiast;Exploring+Software+Development;Building+Projects+One+Commit+at+a+Time;Powered+by+Coffee+%E2%98%95+and+Deadlines&font=Fira+Code&center=true&width=700&height=50&duration=3000&pause=800&color=2ECC71&vCenter=true&size=22" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="280">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="280" alt="Waving Hand" />
 </p>
 
 ---
 
 ### 🎓 About Me
 
-- 🖥️ Computer Science student — **BSCS-5A**, Reg. No. `242201035`
+- 🎓 Computer Science Student — **BSCS-5A**
 - 🏫 **Institute of Space Technology — KICSIT, Kahuta Campus**
-- 📚 Currently deep in: **COAL (Assembly)**, **Applied Physics**, **Advanced Database Management Systems**, **Computer Architecture**
-- 🌱 Always tinkering with something on the side
+- 🆔 Registration No: `242201035`
+- 💻 Passionate about programming, software development, and technology.
+- 🌱 Constantly learning new technologies and improving my development skills.
+- 🚀 Interested in building practical applications and solving real-world problems.
 
-<br>
+---
 
-### 🛠️ Tech & Tools
+### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,nasm,mongodb,nodejs,react,html,css,git,github" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,nasm,java,kotlin,mongodb,mysql,flask,html,css,js,git,github,androidstudio,vscode" />
 </p>
 
-<br>
+---
 
-### ⚡ Currently Working On
+### ⚡ Current Learning & Focus
 
-```txt
-[■■■■■■■■■□□] 80%  COAL Assembly Projects (x86/8086, NASM)
-[■■■■■■□□□□] 60%  Advanced Database Management Systems
-[■■■■■■■□□□] 70%  Computer Architecture Group Work
+```text
+📚 BSCS Coursework & Development
+
+[■■■■■■■■□□] 80%  Computer Organization & Assembly Language
+[■■■■■■■□□□] 70%  Database Management Systems
+[■■■■■■■□□□] 70%  Computer Architecture
+[■■■■■■□□□□] 60%  Software & Application Development
+[■■■■■■□□□□] 60%  Python Programming
 ```
 
-<br>
+*Always learning, experimenting, and improving.*
 
-### 📊 GitHub Stats
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| ⚡ WattWise | Smart electricity bill calculator for different appliances | Kotlin, Android |
+| 🧪 Escape AI Laboratory | First-person 3D escape-room game | Python, Ursina |
+| 🤖 AI Mini Application | On-device machine learning application | Android, TensorFlow Lite |
+
+---
+
+### 📊 GitHub Statistics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Huzaifa0921&show_icons=true&theme=radical&hide_border=true&count_private=true" />
@@ -48,35 +66,53 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Huzaifa0921&theme=radical&hide_border=true" />
 </p>
 
+---
+
+### 📈 Contribution Activity
+
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Huzaifa0921&theme=react-dark&hide_border=true" />
 </p>
 
-<br>
+---
 
 ### 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Huzaifa0921/Huzaifa0921/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Huzaifa0921/Huzaifa0921/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
 </p>
 
-> ⚙️ To make the snake animation above actually appear, add the **[platane/snk](https://github.com/Platane/snk)** GitHub Action to a repo named exactly `Huzaifa0921/Huzaifa0921` — it auto-generates that SVG on a schedule.
+> ⚙️ To enable the animation, configure the [Platane/Snk GitHub Action](https://github.com/Platane/snk) in your profile repository.
 
-<br>
+---
 
-### 🎯 Fun Fact
+### ☕ Fun Fact
 
 ```python
-if coffee == True and deadline == "tomorrow":
-    productivity = "∞"
-else:
-    productivity = "loading..."
+while university_life:
+    attend_classes()
+    write_code()
+    debug_errors()
+    drink_coffee()
+
+    if deadline == "tomorrow":
+        productivity = "UNLIMITED 🚀"
+    else:
+        productivity = "Loading... ⏳"
 ```
 
-<br>
+---
+
+### 👀 Profile Visitors
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Huzaifa0921&label=Profile%20Views&color=2ecc71&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=Huzaifa0921&label=Profile%20Views&color=2ecc71&style=flat" alt="Profile Views" />
 </p>
 
-<p align="center"><i>Thanks for stopping by — feel free to explore my repos! ⭐</i></p>
+<p align="center">
+  <i>"Great things are built one line of code at a time."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and projects.
+</p>
